@@ -1,0 +1,164 @@
+
+    :root {
+      --golden-batter: #E0C068;
+      --olive-harvest: #9D9367;
+      --toasted-caramel: #6D6941;
+      --spiced-wine: #7B2C2C;
+      --cowhide-cocoa: #4B3621;
+      --background-light: #E8D2A7;
+    }
+
+    body {
+      font-family: 'American Typewriter', serif;
+      margin: 0;
+      background-color: var(--background-light);
+      color: var(--cowhide-cocoa);
+    }
+
+    header {
+      background-color: var(--spiced-wine);
+      color: var(--background-light);
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+	  font-weight: 300;
+    }
+
+    header p {
+      font-size: 1.3em;
+      font-family: 'Great Vibes', cursive;
+      margin-top: 5px;
+    }
+	
+    header h5 {
+      font-size: 2em;
+      font-family: 'Great Vibes', cursive;
+      margin-top: 5px;
+	  font-weight: 300;
+    }
+	
+	header h6 {
+      font-size: 1.5em;
+      font-family: 'Great Vibes', cursive;
+      margin-top: 5px;
+	  font-weight: 300;
+    }
+	
+    nav {
+      background-color: var(--olive-harvest);
+      display: flex;
+      justify-content: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color: var(--background-light);
+      text-decoration: none;
+      padding: 15px 30px;
+	  font-family:'American Typewriter', serif;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: var(--golden-batter);
+      color: var(--cowhide-cocoa);
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    main h2 {
+      color: var(--spiced-wine);
+      font-family: 'Great Vibes', cursive;
+      font-size: 3em;
+    }
+
+    main p {
+      line-height: 1.6;
+      font-size: 1.1em;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background-color: var(--toasted-caramel);
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--spiced-wine);
+    }
+
+    .card p {
+      margin: 10px 0 0 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: var(--cowhide-cocoa);
+      color: var(--background-light);
+      margin-top: 50px;
+    }
+	a.button {
+      display: inline-block;
+      padding: 12px 25px;
+      margin-top: 20px;
+      background-color: #708238;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    a.button:hover {
+      background-color: #9D9367;
+      color: #4B3621;
+    }
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column; 
+  }
+  nav a {
+    padding: 10px;
+    font-size: 1.1em;
+  }
+  main {
+    padding: 10px;
+  }
+  header h1 {
+    font-size: 4em;
+	font-weight: semi-bold;
+  }
+    p {
+      font-size: 1.2em;
+      margin: 20px auto;
+      max-width: 600px;
+    }
+    a.button {
+      display: inline-block;
+      padding: 12px 25px;
+      margin-top: 20px;
+      background-color: #708238;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    a.button:hover {
+      background-color: #9D9367;
+      color: #4B3621;
+}
